@@ -20,7 +20,7 @@ const services = [
     ornament: "DATA • ANALYSIS",
     icon: icon3,
     title: "Data Analysis & Insights",
-    desc: "Transforming raw data into clear dashboards, reports, and actionable insights for smarter business decisions."
+    desc: "Transforming raw data through data analysis, machine learning, statistical modeling, and database optimization into clear dashboards, reports, and actionable insights for smarter business decisions."
   },
   {
     id: "s1",

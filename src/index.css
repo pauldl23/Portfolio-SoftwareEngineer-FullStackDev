@@ -259,8 +259,8 @@ body {
   }
 
   .hero-title {
-    font-size: clamp(32px, 10vw, 48px) !important;
-    line-height: 1.1 !important;
+    font-size: clamp(36px, 10vw, 44px) !important;
+    line-height: 1.08 !important;
     margin-bottom: 20px !important;
     letter-spacing: -0.02em !important;
   }
@@ -1163,18 +1163,18 @@ body {
 }
 
 .hero-title {
-  font-size: clamp(48px, 6vw, 84px);
-  line-height: 1.1; /* Increased from 0.95 to prevent overlap */
+  font-size: clamp(56px, 5.3vw, 72px);
+  line-height: 1.08;
   font-weight: 800;
   letter-spacing: -0.03em;
-  margin-bottom: 30px; /* Adjusted to balance the increased line-height */
+  margin-bottom: 30px;
 }
 
 @media (max-width: 768px) {
   .hero-title {
-    font-size: clamp(32px, 12vw, 56px); 
+    font-size: clamp(36px, 10vw, 44px);
     margin-bottom: 25px;
-    line-height: 1.1; /* Adjusted for better clearance */
+    line-height: 1.08;
   }
 }
 

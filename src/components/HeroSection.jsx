@@ -15,9 +15,9 @@ const HeroSection = () => {
         >
           <div className="hero-greeting">HI I'M PAUL —</div>
           <h1 className="hero-title">
-            A Digital <br className="mobile-hide" />
-            Solutions Specialist, <br className="mobile-hide" />
-            Based in <span className="neon-text">Philippines.</span>
+            App Solutions Specialist, <br className="mobile-hide" />
+            Data Analyst & Full Stack <br className="mobile-hide" />
+            Developer based in the <span className="neon-text">Philippines.</span>
           </h1>
 
           <div className="hero-stats-new">
@@ -29,9 +29,9 @@ const HeroSection = () => {
             <div className="stat-divider"></div>
 
             <div className="stat-desc">
-              Helping brands and creators <br />
-              scale with high-end <br />
-              digital experiences.
+              Building responsive apps <br />
+              and full-stack workflows <br />
+              with data-driven insights.
             </div>
           </div>
         </motion.div>
@@ -54,7 +54,7 @@ const HeroSection = () => {
             />
             
             <motion.a 
-              href="https://drive.google.com/file/d/1O2hAYS4jZraRplw7YGogBhzqyxpnfyl7/view?usp=sharing"
+              href="https://docs.google.com/document/d/1Y66utfK1E0Or1ek-Z8DZFcEOJ3-fvyHT/edit?usp=sharing&ouid=104660244708773467236&rtpof=true&sd=true"
               target="_blank"
               rel="noopener noreferrer"
               className="resume-badge-wrap"

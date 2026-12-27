@@ -51,7 +51,7 @@ const Section9Contact = () => {
               <div className="detail-label">
                 <span className="detail-star">✦</span> PHONE
               </div>
-              <p className="detail-value">+63 916 436 7516</p>
+              <p className="detail-value">+63 919 617 4615</p>
             </motion.div>
 
             <motion.div
@@ -70,7 +70,7 @@ const Section9Contact = () => {
 
         {/* CENTER DECORATIVE BADGE (Rotating 'Watch My Resume') */}
         <motion.a
-          href="https://drive.google.com/file/d/1O2hAYS4jZraRplw7YGogBhzqyxpnfyl7/view?usp=sharing"
+          href="https://docs.google.com/document/d/1Y66utfK1E0Or1ek-Z8DZFcEOJ3-fvyHT/edit?usp=sharing&ouid=104660244708773467236&rtpof=true&sd=true"
           target="_blank"
           rel="noopener noreferrer"
           className="contact-resume-badge"

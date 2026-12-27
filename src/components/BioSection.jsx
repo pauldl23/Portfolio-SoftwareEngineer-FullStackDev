@@ -62,9 +62,7 @@ const BioSection = () => {
           </div>
 
           <p className="bio-body-text">
-            I am a graduate of Bachelor of Science in Computer Science,
-            passionate about creating high-end digital solutions and
-            captivating visual stories.
+            Computer Science graduate from the University of St. La Salle working as an App Solutions Specialist, Data Analyst, and Freelance Software Developer. I extract actionable insights through data processing, statistical modeling, and machine learning while building responsive React.js interfaces and full-stack workflows, bridging intelligent data solutions, clean UI design, and creative media production.
           </p>
 
           <div className="bio-cta-wrapper">

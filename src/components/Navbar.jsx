@@ -10,7 +10,7 @@ const Navbar = () => {
         <span className="nav-icon mobile-hide">✧</span>
         <span className="nav-link mobile-hide">+63 919 617 4615</span>
         <span className="nav-icon mobile-hide">✧</span>
-        <span className="nav-link mobile-hide">AVAILABLE FOR FREELANCE</span>
+        <span className="nav-link mobile-hide">OPEN TO WORK · FULL-TIME &amp; FREELANCE</span>
       </div>
     </nav>
   );

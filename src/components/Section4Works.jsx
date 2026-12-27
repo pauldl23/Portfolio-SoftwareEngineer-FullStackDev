@@ -5,6 +5,18 @@ import { fastTransition } from '../utils/animations';
 const workExperiences = [
   {
     id: 1,
+    role: "App Solutions Specialist",
+    company: "Viva Communications, Inc.",
+    date: "Present",
+    location: "Philippines",
+    responsibilities: [
+      "Monitor 3 streaming platforms (Vivamax, Viva One, and VMB) and resolve application issues by managing Jira tickets and querying ClickHouse SQL analytics tables.",
+      "Build internal data consolidation and churn analytics pipelines in Python (Polars, DuckDB) to clean and reconcile multi-partner subscription spreadsheets.",
+      "Develop a single-use QR code redemption microsite using HTML, CSS, JavaScript, Python, and Google Sheets."
+    ]
+  },
+  {
+    id: 2,
     role: "Full Stack Developer",
     company: "Self-Employed / Remote",
     date: "February 2025 - Present",
@@ -19,8 +31,8 @@ const workExperiences = [
     ]
   },
   {
-    id: 2,
-    role: "Assistant EndUser Support",
+    id: 3,
+    role: "Assistant End-User Support",
     company: "Ubiquity Global Services (Internship)",
     date: "July 2025",
     location: "Bacolod City",
@@ -33,7 +45,7 @@ const workExperiences = [
     ]
   },
   {
-    id: 3,
+    id: 4,
     role: "Video Editor / Virtual Assistant",
     company: "Cleaver Creatives",
     date: "August 2024",
@@ -44,14 +56,16 @@ const workExperiences = [
     ]
   },
   {
-    id: 4,
-    role: "Video Editor / Virtual Assistant",
+    id: 5,
+    role: "Virtual Assistant",
     company: "Coachtube",
     date: "February 2024",
     location: "Austin, Texas",
     responsibilities: [
-      "Edited educational sports videos",
-      "Conducted in-depth research on coaching topics and organized materials to support video content creation."
+      "Edited educational sports videos tailored for online coaching audiences.",
+      "Managed website content updates, ensuring pages stayed accurate, organized, and up to date.",
+      "Integrated data analysis into daily virtual assistance workflows to track content performance and support informed decision-making.",
+      "Conducted in-depth research on coaching topics and organized reference materials to streamline video production."
     ]
   }
 ];
@@ -90,7 +104,7 @@ const Section4Works = () => {
             </p>
 
             <motion.a
-              href="https://drive.google.com/file/d/1O2hAYS4jZraRplw7YGogBhzqyxpnfyl7/view?usp=sharing"
+              href="https://docs.google.com/document/d/1Y66utfK1E0Or1ek-Z8DZFcEOJ3-fvyHT/edit?usp=sharing&ouid=104660244708773467236&rtpof=true&sd=true"
               target="_blank"
               rel="noopener noreferrer"
               className="watch-resume-btn-new"
@@ -174,17 +188,19 @@ const Section4Works = () => {
                 </div>
               </div>
 
-              <div className="exp-modal-body">
-                <h4 className="exp-modal-section-title">KEY RESPONSIBILITIES & CONTRIBUTIONS</h4>
-                <ul className="exp-modal-bullets">
-                  {selectedExperience.responsibilities.map((resp, i) => (
-                    <li key={i} className="exp-modal-bullet-item">
-                      <span className="bullet-spark">✦</span>
-                      <span>{resp}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {selectedExperience.responsibilities.length > 0 && (
+                <div className="exp-modal-body">
+                  <h4 className="exp-modal-section-title">KEY RESPONSIBILITIES & CONTRIBUTIONS</h4>
+                  <ul className="exp-modal-bullets">
+                    {selectedExperience.responsibilities.map((resp, i) => (
+                      <li key={i} className="exp-modal-bullet-item">
+                        <span className="bullet-spark">✦</span>
+                        <span>{resp}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               <div className="exp-modal-footer-mobile">
                 <button
